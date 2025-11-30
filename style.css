@@ -1,0 +1,78 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  /* font-size: 10px; */
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.8rem;
+  line-height: 1.4;
+  min-height: 100vh;
+  padding: 2.5rem;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, #285c2a 0%, #1e2b1f 100%);
+  background-repeat: no-repeat;
+  color: white;
+}
+
+.app-container {
+  display: flex;
+  max-width: 40rem;
+  gap: 2.3rem;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+
+  & img {
+    width: 100%;
+    border-radius: 3rem;
+    border: solid 0.5rem #98a4b2;
+  }
+
+  & .track-info {
+    text-align: center;
+
+    & h1 {
+      margin-bottom: 0.54rem;
+    }
+  }
+
+  & .buttons-container {
+    display: flex;
+    gap: 3.9rem;
+    justify-content: space-between;
+    align-items:center;
+
+    & svg {
+      height: 4rem;
+    }
+
+
+    & #play-pause {
+      height: 6rem;
+
+      &  svg{
+        height: 6rem;
+      }
+    }
+
+    & .pause {
+      display: none;
+    }
+
+    & #play-pause.tocando .play {
+      display: none;
+    }
+
+    & #play-pause.tocando .pause {
+      display: block;
+    }
+  }
+}
